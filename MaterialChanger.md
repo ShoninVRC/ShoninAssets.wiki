@@ -6,7 +6,7 @@ SelectModeを選択します。
 RenderersまたはAvatarに、Skinned Mesh RendererコンポーネントまたはアバターのRootオブジェクトを指定します。  
 TargetFolderを指定します。  
 Applyボタンを押すと、指定された全てのSkinned Mesh RendererコンポーネントのマテリアルをTargetFolder直下にあるマテリアルに差し替えます。  
-Select Select Mode.  
+Select "Select Mode".  
 For Renderers or Avatar, specify the root object of the Skinned Mesh Renderer component or avatar.  
 Specify the Target Folder.  
 Click the Apply button to replace the material of all specified Skinned Mesh Renderer components with the material directly under Target Folder.
