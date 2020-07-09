@@ -6,6 +6,7 @@ LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
 VRChatのアバターのカラーバリエーションの管理が面倒だったので作りました。VRMを作る時とかに一発でマテリアル切り替えれるので便利です。  
 I made it because managing color variations of avatars in VRChat was troublesome. This is convenient because you can easily switch materials when creating a VRM.
 # Usage
+エディタ画面上部のMaterialChanger/MaterialChangerからウィンドウを開きます。  
 SelectModeを選択します。  
 RenderersまたはAvatarに、Skinned Mesh RendererコンポーネントまたはアバターのRootオブジェクトを指定します。  
 TargetFolderを指定します。  
