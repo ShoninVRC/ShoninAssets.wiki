@@ -12,8 +12,10 @@ Specify the Target Folder.
 Click the Apply button to replace the material of all specified Skinned Mesh Renderer components with the material directly under Target Folder.
 
 ## Select Mode
-* Skinned Mesh Renderer
+* Skinned Mesh Renderer  
   手動でSkinned Mesh Rendererを指定します。複数指定が可能です。  
   Manually specify the Skinned Mesh Renderer. Allows multiple specifications are.
-* Avatar Root
+
+* Avatar Root  
+  アバターのRootオブジェクトを指定します。アバターのRootオブジェクトの下にあるすべてのオブジェクトのSkinned Mesh Rendererのマテリアルが変更されます。  
   Specifies the avatar's Root object. The skinned mesh renderer materials for all objects under the avatar's Root object have been changed.
