@@ -1,6 +1,7 @@
 # License
 このスクリプトはMITライセンスで提供致します。  
-This script is provided under the MIT license.
+This script is provided under the MIT license.  
+LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
 # Background
 自明です。  
 Trivial.
