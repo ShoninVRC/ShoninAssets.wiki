@@ -1,6 +1,9 @@
 # License
 このスクリプトはMITライセンスで提供致します。  
 This script is provided under the MIT license.
+# Background
+自明です。  
+Trivial.
 # Usage
 アバターのRootオブジェクトを指定してApplyボタンを押すとアバターの全てのDynamic BoneコンポーネントのRootがDynamic Boneコンポーネントがアタッチされているオブジェクトに設定されます。  
 specify the root object of the avatar and press the Apply button, the root of all Dynamic Bone components of the avatar will be set to the object to which the Dynamic Bone component is attached.
