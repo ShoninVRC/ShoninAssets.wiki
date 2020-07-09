@@ -1,7 +1,6 @@
 # License
 このスクリプトはMITライセンスで提供致します。  
 This script is provided under the MIT license.
-***
 # Usage
 SelectModeを選択し、Skinned Mesh RendererコンポーネントまたはアバターのRootオブジェクトとTargetFolderを指定してApplyボタンを押すと指定された全てのSkinned Mesh RendererコンポーネントのマテリアルをTargetFolder直下にあるマテリアルに差し替えます。  
 Select "Select Mode", specify the Root object and Target Folder of Skinned Mesh Renderer component or avatar, and click the Apply button to replace the material of all specified Skinned Mesh Renderer components with the material directly under Target Folder.
