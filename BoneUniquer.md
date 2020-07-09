@@ -1,6 +1,7 @@
 # License
 このスクリプトはMITライセンスで提供致します。
-This script is provided under the MIT license.
+This script is provided under the MIT license.  
+LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
 # Background
 同じ名前のボーンがあると動作しないスクリプトがあったので作りました。VRChatアバターの衣装を着せた後に実行しておくと良いです。  
 I made it because there was a script that did not work if there were bones with the same name. It's a good idea to run it after putting on your VRChat avatar costume.
