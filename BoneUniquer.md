@@ -2,7 +2,8 @@
 このスクリプトはMITライセンスで提供致します。
 This script is provided under the MIT license.
 # Background
-同じ名前のボーンがあると動作しないスクリプトがあったので作りました。VRChatアバターの衣装を着せた後に実行しておくと良いです。
+同じ名前のボーンがあると動作しないスクリプトがあったので作りました。VRChatアバターの衣装を着せた後に実行しておくと良いです。  
+I made it because there was a script that did not work if there were bones with the same name. It's a good idea to run it after putting on your VRChat avatar costume.
 # Usage
 ゲームオブジェクトを指定してApplyボタンを押すと配下の全てのゲームオブジェクトにユニークな名前を付けます。  
 Specify a game object and press the Apply button to give all the game objects under it a unique name.
