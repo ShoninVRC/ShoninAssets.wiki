@@ -9,7 +9,7 @@ Specify a game object and press the Apply button to give all the game objects un
 # Naming convention
 ユニークではない名前を持つオブジェクトは、元々の名前の後ろに数字の1を付け足した名前にされます。  
 例:Spine > Spine1  
-Objects with non-unique names will have the original name followed by the number 1.
+Objects with non-unique names will have the original name followed by the number 1.  
 Example:Spine > Spine1
 
 それでも名前がユニークにならない場合は、さらにその後ろにユニークになるまでインクリメントされた数字が付け足された名前にされます。  
