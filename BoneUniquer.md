@@ -1,11 +1,11 @@
 # License
 このスクリプトはMITライセンスで提供致します。
 This script is provided under the MIT license.
-
+# Background
+同じ名前のボーンがあると動作しないスクリプトがあったので作りました。VRChatアバターの衣装を着せた後に実行しておくと良いです。
 # Usage
 ゲームオブジェクトを指定してApplyボタンを押すと配下の全てのゲームオブジェクトにユニークな名前を付けます。  
 Specify a game object and press the Apply button to give all the game objects under it a unique name.
-
 # Naming convention
 ユニークではない名前を持つオブジェクトは、元々の名前の後ろに数字の1を付け足した名前にされます。  
 例:Spine > Spine1  
