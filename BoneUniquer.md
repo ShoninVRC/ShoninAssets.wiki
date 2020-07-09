@@ -1,5 +1,5 @@
 # License
-このスクリプトはMITライセンスで提供致します。
+このスクリプトはMITライセンスで提供致します。  
 This script is provided under the MIT license.  
 LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
 # Background
