@@ -7,8 +7,8 @@ LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
 I made it because there was a script that did not work if there were bones with the same name. It's a good idea to run it after putting on your VRChat avatar costume.
 # Usage
 エディタ画面上部のShoninAssets/BoneUniquerからウィンドウを開きます。  
-Open the window from ShoninAssets/BoneUniquer at the top of the editor screen.
 ゲームオブジェクトを指定してApplyボタンを押すと配下の全てのゲームオブジェクトにユニークな名前を付けます。  
+Open the window from ShoninAssets/BoneUniquer at the top of the editor screen.  
 Specify a game object and press the Apply button to give all the game objects under it a unique name.
 # Naming convention
 ユニークではない名前を持つオブジェクトは、元々の名前の後ろに数字の1を付け足した名前にされます。  
