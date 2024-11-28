@@ -8,12 +8,12 @@ LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
 
 It is a hassle to re-set the default shape key when re-create an avatar or creating another version of the avatar .
 # Usage
-エディタ画面上部のShoninAssets/ShapeKeyValueCopyからウィンドウを開きます。
-Copy meshes rootにコピー元のアバターのrootオブジェクト、Paste meshes rootにペースト先のアバターのrootオブジェクトを指定します。
-Applyボタンを押すと、コピー元の全ての子オブジェクトのシェイプキーの値がペースト先の全ての子オブジェクトの同盟シェイプキーの値にコピーされます。
-うまくコピーできなかった場合はCtrl+ZなどでUndoしてください。
+エディタ画面上部のShoninAssets/ShapeKeyValueCopyからウィンドウを開きます。  
+Copy meshes rootにコピー元のアバターのrootオブジェクト、Paste meshes rootにペースト先のアバターのrootオブジェクトを指定します。  
+Applyボタンを押すと、コピー元の全ての子オブジェクトのシェイプキーの値がペースト先の全ての子オブジェクトの同盟シェイプキーの値にコピーされます。  
+Undo、Redoに対応しています。
 
 To open the Console, from Unity’s main menu go to ShoninAssets > ShapeKeyValueCopy.
 Specify the root object of the source avatar in "Copy meshes root" and the root object of the destination avatar in "Paste meshes root".
 By pressing the Apply button, the shape key values of all child objects in the source are copied to the same shape key values of all child objects of the same name in the destination.
-Undo is supported.
+Suppoted Undo and Redo.
