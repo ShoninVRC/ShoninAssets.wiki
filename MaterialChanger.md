@@ -19,7 +19,8 @@ Open the window from ShoninAssets/MaterialChanger at the top of the editor scree
 Select "Select Mode".  
 For Renderers or Avatar, specify the root object of the Skinned Mesh Renderer component or avatar.  
 Specify the Target Folder.  
-Click the Apply button to replace the material of all specified Skinned Mesh Renderer components with the material directly under Target Folder.
+Click the Apply button to replace the material of all specified Skinned Mesh Renderer components with the material directly under Target Folder.  
+Supported Undo and Redo.
 
 ## Select Mode
 * Skinned Mesh Renderer  
