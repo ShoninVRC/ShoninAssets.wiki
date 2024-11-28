@@ -38,3 +38,12 @@ Specifies the filename of the animation file. If no file name is specified, the 
 値が0のシェイプキーを含めます。
 
 Include shape keys with a value of 0.
+## Reference animation clip
+参照するアニメーションファイルを指定します。アニメーションファイルが指定されている場合はその内容をコピーした上でアニメーションファイルを作成します。
+
+Specifies the animation file to be referenced. If the animation file is specified, its content is copied and then the animation file is created.
+
+## Bake
+アニメーションファイルを出力します。
+
+Make animation files.
