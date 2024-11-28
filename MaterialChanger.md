@@ -13,6 +13,7 @@ SelectModeを選択します。
 RenderersまたはAvatarに、Skinned Mesh RendererコンポーネントまたはアバターのRootオブジェクトを指定します。  
 TargetFolderを指定します。  
 Applyボタンを押すと、指定された全てのSkinned Mesh RendererコンポーネントのマテリアルをTargetFolder直下にあるマテリアルに差し替えます。  
+Undo、Redoに対応しています。
 
 Open the window from ShoninAssets/MaterialChanger at the top of the editor screen.  
 Select "Select Mode".  
