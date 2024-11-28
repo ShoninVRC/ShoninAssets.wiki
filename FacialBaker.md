@@ -33,7 +33,7 @@ Specifies the folder path where the animation files are to be saved. If the spec
 ## File Name
 アニメーションファイルのファイル名を指定します。ファイル名が指定されない場合は現在時刻が使用されます。
 
-Specifies the filename of the animation file.If no file name is specified, the current time is used.
+Specifies the filename of the animation file. If no file name is specified, the current time is used.
 ## Include zero value
 値が0のシェイプキーを含めます。
 
