@@ -3,9 +3,9 @@
 
 This script is provided under the MIT license.  
 LICENSE:https://github.com/ShoninVRC/ShoninAssets/blob/master/LICENSE
-# Background
+# 背景
 アバターの作り直しや、別バージョンの作成時にブレンドシェイプやマテリアル等の再設定が面倒でした。
-# Usage
+# 使い方
 エディタ画面上部のShoninAssets/Avatar Visual Transferからウィンドウを開きます。  
 コピー元にコピー元のアバターのrootオブジェクト、ペースト先にペースト先のアバターのrootオブジェクトを指定します。  
 
