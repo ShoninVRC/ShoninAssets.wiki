@@ -17,3 +17,6 @@ To open the Console, from Unity’s main menu go to ShoninAssets > ShapeKeyValue
 Specify the root object of the source avatar in "Copy meshes root" and the root object of the destination avatar in "Paste meshes root".  
 By pressing the Apply button, the shape key values of all child objects in the source are copied to the same shape key values of all child objects of the same name in the destination.  
 Suppoted Undo and Redo.
+
+# Notice
+この機能は2026/5/31を以て削除されました。Avatar Visual Transferをご利用ください。
