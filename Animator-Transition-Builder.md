@@ -65,5 +65,3 @@ Set the parameter’s “Name” and “Type (`Int` / `Float` / `Bool`)”.
 #### ■ Generation Options
 * **Clear Existing Transitions**: Check this box to delete existing transitions from the selected starting point and then recreate them.
 * **Automatically Generate Transitions**: Builds transitions based on the settings.
-
-Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
