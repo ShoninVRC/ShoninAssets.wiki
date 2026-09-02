@@ -43,6 +43,21 @@ Include shape keys with a value of 0.
 
 Specifies the animation file to be referenced. If the animation file is specified, its content is copied and then the animation file is created.
 
+##Reference Properties
+参照するアニメーションファイルに含まれているプロパティのうち、追加又は除外するプロパティを指定します。全てのチェックが外れている場合は参照するアニメーションファイルを無視します。
+
+Specify which properties to include or exclude from the referenced animation file. If all checkboxes are unchecked, the referenced animation file will be ignored.
+
+## All / None
+プロパティのチェックボックス全てをチェック、非チェックします。
+
+Check or uncheck all properties checkboxes.
+
+##Exclude
+チェックされている場合、参照するアニメーションに含まれるプロパティと同じプロパティを除外します。チェックが外れている場合、参照するアニメーションのキーを新規アニメーションに追加します。
+
+If this box is checked, properties that match those in the referenced animation will be excluded. If unchecked, keys from the referenced animation will be added to the new animation.
+
 ## Bake
 アニメーションファイルを出力します。
 
